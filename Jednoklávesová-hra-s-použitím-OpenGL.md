@@ -1,4 +1,4 @@
-#  Jednoklávesová hra s použitím OpenGL
+
 ## projekt do PGR(Počítačová grafika)
 ![](http://s017.radikal.ru/i408/1612/c8/7fb74fbf4e72.jpg)
  
